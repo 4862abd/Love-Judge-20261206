@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+openai
+chromadb==1.5.9
+numpy>=2.0.0
+langgraph
+tiktoken
+python-dotenv
+pydantic
